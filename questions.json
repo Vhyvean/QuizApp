@@ -1,0 +1,37 @@
+
+    [{
+        "question": "Which habit is most important for personal growth?",
+        "options": ["Complaining", "Consistency", "Avoiding challenges", "Procrastinating"],
+        "answer": "Consistency"
+    },
+    {
+        "question": "Which of these is a renewable source of energy?",
+        "options": ["Coal", "Natural Gas", "Solar Power", "Diesel"],
+        "answer": "Solar Power"
+    },
+    {
+        "question": "What does it mean when someone says 'health is wealth'?",
+        "options": [
+            "Money can buy good health",
+            "Being healthy is more valuable than having money",
+            "Only rich people stay healthy",
+            "Hospitals make people rich"
+        ],
+        "answer": "Being healthy is more valuable than having money"
+    },
+    {
+        "question": "Which skill is becoming most important in the modern digital world?",
+        "options": ["Typing only", "Ignoring technology", "Digital literacy", "Using only paper notebooks"],
+        "answer": "Digital literacy"
+    },
+    {
+        "question": "What is the main reason people set life goals?",
+        "options": [
+            "To impress others",
+            "To have direction and purpose",
+            "Because everyone does it",
+            "To avoid making decisions"
+        ],
+        "answer": "To have direction and purpose"
+    }
+]
